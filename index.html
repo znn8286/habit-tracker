@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>習慣追蹤 Habit Tracker</h1>
+
+    <div class="authBox">
+        <input id="email" type="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Password">
+        <button id="btnSignUp">註冊</button>
+        <button id="btnSignIn">登入</button>
+        <button id="btnSignOut" style="display:none;">登出</button>
+        <div id="userInfo">尚未登入</div>
+    </div>
+
+
+    <div class="container">
+        <input id="habitInput" type="text" placeholder="輸入新習慣…">
+        <button onclick="addHabit()">新增習慣</button>
+
+        <ul id="habitList"></ul>
+
+        <hr>
+
+        <div class="calendarBox">
+            <h2 id="calendarTitle">月曆</h2>
+
+            <div class="calHeader">
+                <button onclick="prevMonth()">&lt;</button>
+                <div id="monthLabel"></div>
+                <button onclick="nextMonth()">&gt;</button>
+
+            </div>
+            
+            <div class="calWeek">
+                <div>日</div><div>一</div><div>二</div><div>三</div><div>四</div><div>五</div><div>六</div>
+            </div>
+
+            <div id="calendarGrid" class="calGrid"></div>
+        </div>
+
+    </div>
+
+   <script type="module" src="script.js"></script>
+
+</body>
+</html>

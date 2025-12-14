@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background:floralwhite;
+    padding: 20px;
+}
+
+.container {
+    max-width: 400px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+li {
+    margin-bottom: 10px;
+    list-style: none;
+}
+
+button {
+    padding: 4px 8px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+li div {
+    margin-bottom: 4px;
+}
+button {
+    margin-right: 4px;
+}
+.calendarBox { margin-top: 14px; }
+
+.calHeader{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:8px;
+}
+
+#monthLabel{
+  font-weight:700;
+}
+
+.calWeek, .calGrid{
+  display:grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap:6px;
+}
+
+.calWeek div{
+  text-align:center;
+  font-weight:700;
+  padding:6px 0;
+}
+
+.dayCell{
+  background:#f3f3f3;
+  border-radius:8px;
+  padding:10px 0;
+  text-align:center;
+  cursor:pointer;
+  user-select:none;
+}
+
+.dayCell.empty{
+  background:transparent;
+  cursor:default;
+}
+
+.dayCell.done{
+  background:#d6f5d6;
+  font-weight:700;
+}
+
+
